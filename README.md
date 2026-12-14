@@ -37,7 +37,7 @@ flowchart LR
 
 前端位于 [frontend/src/App.vue](/D:/PyCharm/Multi-turn_dialogue_evaluation1111/frontend/src/App.vue) 和 [frontend/src/composables/useEval.ts](/D:/PyCharm/Multi-turn_dialogue_evaluation1111/frontend/src/composables/useEval.ts)。
 
-它做三件事：
+它主要做三件事：
 
 1. 选择任务文件。
 2. 选择场景来源与对话来源。
